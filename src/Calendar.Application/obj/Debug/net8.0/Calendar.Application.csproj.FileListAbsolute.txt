@@ -1,0 +1,16 @@
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.csproj.AssemblyReference.cache
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.AssemblyInfoInputs.cache
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.AssemblyInfo.cs
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.csproj.CoreCompileInputs.cache
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.sourcelink.json
+/workspace/src/Calendar.Application/bin/Debug/net8.0/Calendar.Application.deps.json
+/workspace/src/Calendar.Application/bin/Debug/net8.0/Calendar.Application.dll
+/workspace/src/Calendar.Application/bin/Debug/net8.0/Calendar.Application.pdb
+/workspace/src/Calendar.Application/bin/Debug/net8.0/Calendar.Domain.dll
+/workspace/src/Calendar.Application/bin/Debug/net8.0/Calendar.Domain.pdb
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.833D0BE5.Up2Date
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.dll
+/workspace/src/Calendar.Application/obj/Debug/net8.0/refint/Calendar.Application.dll
+/workspace/src/Calendar.Application/obj/Debug/net8.0/Calendar.Application.pdb
+/workspace/src/Calendar.Application/obj/Debug/net8.0/ref/Calendar.Application.dll

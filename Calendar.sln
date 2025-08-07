@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{4133AE53-3F6F-4B25-8B7E-1282E159DAC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calendar.Api", "src\Calendar.Api\Calendar.Api.csproj", "{51117EA3-55FC-4B01-8DF4-B68E6155186D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calendar.Domain", "src\Calendar.Domain\Calendar.Domain.csproj", "{CE2436AD-02A6-4184-80B0-834F4A631F0F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calendar.Application", "src\Calendar.Application\Calendar.Application.csproj", "{5D6D617E-3F11-46CB-8E48-81DCF13C7EEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calendar.Infrastructure", "src\Calendar.Infrastructure\Calendar.Infrastructure.csproj", "{74461527-1480-48BA-9828-F477599FED7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51117EA3-55FC-4B01-8DF4-B68E6155186D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51117EA3-55FC-4B01-8DF4-B68E6155186D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51117EA3-55FC-4B01-8DF4-B68E6155186D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51117EA3-55FC-4B01-8DF4-B68E6155186D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE2436AD-02A6-4184-80B0-834F4A631F0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE2436AD-02A6-4184-80B0-834F4A631F0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE2436AD-02A6-4184-80B0-834F4A631F0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE2436AD-02A6-4184-80B0-834F4A631F0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D6D617E-3F11-46CB-8E48-81DCF13C7EEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D6D617E-3F11-46CB-8E48-81DCF13C7EEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D6D617E-3F11-46CB-8E48-81DCF13C7EEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D6D617E-3F11-46CB-8E48-81DCF13C7EEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74461527-1480-48BA-9828-F477599FED7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74461527-1480-48BA-9828-F477599FED7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74461527-1480-48BA-9828-F477599FED7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74461527-1480-48BA-9828-F477599FED7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{51117EA3-55FC-4B01-8DF4-B68E6155186D} = {4133AE53-3F6F-4B25-8B7E-1282E159DAC2}
+		{CE2436AD-02A6-4184-80B0-834F4A631F0F} = {4133AE53-3F6F-4B25-8B7E-1282E159DAC2}
+		{5D6D617E-3F11-46CB-8E48-81DCF13C7EEF} = {4133AE53-3F6F-4B25-8B7E-1282E159DAC2}
+		{74461527-1480-48BA-9828-F477599FED7D} = {4133AE53-3F6F-4B25-8B7E-1282E159DAC2}
+	EndGlobalSection
+EndGlobal
